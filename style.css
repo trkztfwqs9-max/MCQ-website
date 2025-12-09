@@ -1,0 +1,40 @@
+body{
+  font-family:Arial;
+  background:#f0f4ff;
+  padding:20px;
+}
+
+.box{
+  background:white;
+  padding:20px;
+  border-radius:10px;
+  max-width:500px;
+  margin:auto;
+  box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+
+.hidden{ display:none; }
+
+#options li{
+  list-style:none;
+  padding:10px;
+  margin-top:10px;
+  border:1px solid #ccc;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+#options li.correct{
+  background:#d4ffd8;
+  border-color:#28a745;
+}
+
+#options li.wrong{
+  background:#ffd4d4;
+  border-color:#dc3545;
+}
+
+#options.disabled{
+  pointer-events:none;
+  opacity:0.8;
+		}
